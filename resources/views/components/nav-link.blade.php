@@ -1,0 +1,1 @@
+<a {{ $attributes }} class="{{ $active ? 'block rounded-md bg-amber-900 text-amber-50 font-bold' : 'block rounded-md text-amber-950/80 hover:bg-amber-900/10 hover:text-amber-950 font-medium' }} px-3 py-2 text-base tracking-wide transition-colors" aria-current="{{ $active ? 'page' : 'false' }}">{{ $slot }}</a>
